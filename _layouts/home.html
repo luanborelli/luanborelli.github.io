@@ -4,7 +4,10 @@ layout: default
 <header>
   <h1 class="site-title home-site-title">{{ site.title }}</h1>
   {%-if site.theme_config.show_description-%}
-    <p class="site-description">{{ site.description }}</p>
+    {%- capture languages -%}
+      English&nbsp;<span class="language-marker" aria-hidden="true">en</span> and Portuguese&nbsp;<span class="language-marker" aria-hidden="true">pt</span>
+    {%- endcapture -%}
+    <p class="site-description">{{ site.description | replace_first: "English and Portuguese", languages }}</p>
   {%-endif-%}
 </header>
 

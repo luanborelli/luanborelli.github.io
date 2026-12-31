@@ -131,8 +131,32 @@ li { margin: 0.4rem 0; }
   list-style-type: square;
 }
 
-.post-list {
-  list-style-type: square;
+.language-marker {
+  color: #717174;
+  font-size: 0.825rem;
+  font-style: italic;
+  line-height: 1;
+}
+
+.post-list-entry {
+  list-style-type: none;
+  position: relative;
+
+  .language-marker {
+    position: absolute;
+    inset-inline-end: calc(100% + 0.66rem);
+    top: 0.33rem;
+    white-space: nowrap;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .post-list .post-list-date {
