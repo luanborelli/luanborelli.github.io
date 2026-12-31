@@ -2,6 +2,8 @@
 layout: post
 title: "Title"
 category: category
+# Use en for English or pt-BR for Brazilian Portuguese.
+lang: en
 # Optional. Keep the description to about 80 characters for link previews.
 # description: "A short sentence in the language of the post."
 # image: /assets/example.jpg
