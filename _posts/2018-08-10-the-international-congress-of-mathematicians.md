@@ -2,6 +2,11 @@
 layout: post
 title: The International Congress of Mathematicians
 category: math
+description: "My nine days as a volunteer at the 2018 ICM in Rio de Janeiro."
+image:
+  path: https://raw.githubusercontent.com/luanborelli/luanborelli.github.io/master/_posts/av.jpg
+  width: 729
+  height: 729
 ---
 In the past few days, I had the chance to participate as a selected volunteer in the 2018 edition of the [International Congress of Mathematicians](https://en.wikipedia.org/wiki/International_Congress_of_Mathematicians) (ICM). The ICM stands as the world's largest conference dedicated to Mathematics, taking place every four years and managed by the [International Mathematical Union](https://en.wikipedia.org/wiki/International_Mathematical_Union) (IMU). This edition—the first-ever to happen in a Latin American country—was made possible through the efforts of the [Instituto Nacional de Matemática Pura e Aplicada](https://en.wikipedia.org/wiki/Instituto_Nacional_de_Matem%C3%A1tica_Pura_e_Aplicada) (IMPA).
 

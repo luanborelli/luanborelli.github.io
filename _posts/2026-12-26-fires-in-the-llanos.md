@@ -2,6 +2,11 @@
 layout: post
 title: Fires in the Llanos
 category: curiosities
+description: "Three fires in Colombia, as seen from my airplane window and from space."
+image:
+  path: /assets/llanos/flight.png
+  width: 2560
+  height: 1584
 ---
 
 I was supposed to fly from Houston to Rio de Janeiro on the evening of December 23. After my flight was canceled, I didn’t get off the ground until [1:24 p.m. the next day](https://www.flightstats.com/v2/flight-details/UA/129?year=2026&month=12&date=23&flightId=1426601404) and ended up spending Christmas Eve aboard [United flight UA129](https://www.flightradar24.com/data/playback/431de970).

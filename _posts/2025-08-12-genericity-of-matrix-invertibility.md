@@ -2,6 +2,7 @@
 layout: post
 title: Genericity of Matrix Invertibility
 category: category
+description: "A short proof in the Euclidean topology and a shorter one in the Zariski topology."
 ---
 In topology, a property that holds on a dense open subset of a space is called a [generic property](https://en.wikipedia.org/wiki/Generic_property) in that space. Intuitively, points satisfying a generic property can be found arbitrarily close to *any* point in the space, and sufficiently small perturbations to such points preserve the property. Loosely speaking, the property holds almost everywhere.[^1]
 

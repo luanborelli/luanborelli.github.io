@@ -2,6 +2,8 @@
 layout: post
 title: Leis Macroeconômicas Existem?
 category: macroeconomics
+lang: pt-BR
+description: "Resenha de The Methodology of Empirical Macroeconomics, de Kevin D. Hoover."
 ---
 _Este texto fora [originalmente publicado](https://valor.globo.com/eu-e/noticia/2022/01/07/leis-macroeconomicas-existem.ghtml) no dia 7 de janeiro de 2022, no jornal [Valor Econômico](https://valor.globo.com/), em versão impressa e digital._
 

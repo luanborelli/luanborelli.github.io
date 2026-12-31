@@ -2,6 +2,8 @@
 layout: post
 title: Delfim Netto
 category: politics
+lang: pt-BR
+description: "Algumas palavras sobre o Delfim político, escritas no dia de sua morte."
 ---
 Faleceu, hoje, Antonio Delfim Netto. A verdade é que Delfim como economista foi infinitesimalmente pequeno, especialmente quando comparado com o que foi como político. Como político, Delfim foi gigante — não necessariamente no sentido positivo da palavra. Delfim era, sobretudo, um gerente do poder. Sabia agradar quem importava, gerenciar pessoas e aparelhar o estado espalhando inteligentemente seus cupinchas — todos muito sabiamente selecionados — nos postos de maior importância da administração pública, tudo isto ao sabor de seus interesses. Nisto, era mestre; era gênio. 
 

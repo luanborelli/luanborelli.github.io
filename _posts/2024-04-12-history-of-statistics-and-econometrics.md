@@ -2,6 +2,7 @@
 layout: post
 title: On the History of Statistics and Econometrics
 category: statistics
+description: "A reading list on the history of statistics and econometrics, updated as I go."
 ---
 I regularly update this blog entry with references on the history of Statistics and Econometrics that I find interesting.
 ### On the General History of Econometrics

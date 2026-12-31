@@ -2,6 +2,7 @@
 layout: post
 title: Destructive Specialization
 category: economics
+description: "Collected passages on the human cost of the division of labour."
 ---
 [This](https://twitter.com/michael_nielsen/status/1786548228416008427) is Michael Nielsen.
 

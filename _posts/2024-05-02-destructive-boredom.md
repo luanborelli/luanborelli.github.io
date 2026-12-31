@@ -2,6 +2,7 @@
 layout: post
 title: Destructive Boredom
 category: literature
+description: "Collected passages on boredom and discontent."
 ---
 
 This is [Francis Fukuyama](https://en.wikipedia.org/wiki/Francis_Fukuyama), in [_The End of History and the Last Man_](https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man).

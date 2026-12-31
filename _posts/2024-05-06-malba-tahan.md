@@ -2,6 +2,8 @@
 layout: post
 title: Malba Tahan
 category: math
+lang: pt-BR
+description: "De como meu avô se tornou aluno de Malba Tahan e descobriu sua coleção de sapos."
 ---
 Celebramos hoje, no dia seis de maio, o Dia Nacional da Matemática, comemorado em homenagem a Ali Iezid Izz-Edim ibn Salim Hank Malba Tahan, ou simplesmente [Malba Tahan](https://pt.wikipedia.org/wiki/Malba_Tahan) — pseudônimo de [Júlio César Mello e Souza](https://mathshistory.st-andrews.ac.uk/Biographies/Souza/), notório matemático, escritor e educador brasileiro. 
 

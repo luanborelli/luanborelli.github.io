@@ -2,6 +2,7 @@
 layout: post
 title: Le Cam's Nine Principles
 category: statistics
+description: "As Lucien Le Cam once put it, “Do not trust any principle.”"
 ---
 In a rather funny article criticizing the maximum likelihood *principle*, [Lucien Le Cam](https://en.wikipedia.org/wiki/Lucien_Le_Cam) outlined nine principles.
 

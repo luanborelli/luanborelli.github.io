@@ -2,6 +2,9 @@
 layout: post
 title: "Title"
 category: category
+# Optional. Keep the description to about 80 characters for link previews.
+# description: "A short sentence in the language of the post."
+# image: /assets/example.jpg
 ---
 Block quote:
 

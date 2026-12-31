@@ -2,6 +2,7 @@
 layout: post
 title: Science and Politics
 category: academia
+description: "Collected passages on the politics of academic life."
 ---
 This is Katalin Karikó, in *Breaking Through: My Life in Science*.
 

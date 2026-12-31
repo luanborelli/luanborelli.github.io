@@ -2,6 +2,7 @@
 layout: post
 title: A Simple Test for Global Identification
 category: statistics
+description: "A note on Bravo, Escanciano and Otsu’s test for global identification in GMM."
 ---
 
 Consider an extremum (point) estimator $\hat\theta$, i.e., the argmax of a sample criterion function $Q_n(\theta)$. Examples include maximum likelihood (ML) and generalized method of moments (GMM) estimators. It is well known that the consistency and asymptotic normality of extremum estimators rely on a set of regularity conditions, which are often difficult to verify or test. One key condition is (global) identification.
