@@ -99,6 +99,7 @@ p { margin: 1rem 0; }
 }
 
 .site-description,
+blockquote,
 .post-content p {
   text-align: justify;
   text-justify: inter-word;
@@ -193,4 +194,24 @@ img {
   max-width: 100%;
   display: block;
   margin: 0 auto;
+}
+
+figcaption,
+.post-content .caption,
+.post-content p > img + small,
+.post-content p > a:has(> img) + small {
+  display: block;
+  margin-top: 0.5rem;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+}
+
+figcaption > small { font-size: inherit; }
+
+.post-content figcaption p {
+  margin: 0;
+  text-align: inherit;
 }
