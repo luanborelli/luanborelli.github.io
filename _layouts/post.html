@@ -32,3 +32,14 @@ window.MathJax = {
     {{ content }}
   </div>
 </article>
+
+<script>
+  for (const link of document.querySelectorAll(".post-content a[href]")) {
+    if (link.hasAttribute("download") || !["http:", "https:"].includes(link.protocol)) continue;
+    // Keep footnotes and other jumps within the current page in this tab.
+    if (link.origin === location.origin && link.pathname === location.pathname && link.search === location.search) continue;
+
+    link.target = "_blank";
+    link.relList.add("noopener", "noreferrer");
+  }
+</script>
