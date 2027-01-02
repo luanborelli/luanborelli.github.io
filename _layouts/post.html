@@ -29,7 +29,12 @@ window.MathJax = {
   <h1 class="post-title">{{ page.title }}</h1>
 
   <div class="post-content">
-    {{ content }}
+    {% assign post_language = page.lang | default: "en" | split: "-" | first | downcase -%}
+    {% if post_language == "pt" -%}
+      {{ content | replace: 'data-content="footnotes"', 'data-content="notas de rodapé"' }}
+    {%- else -%}
+      {{ content }}
+    {%- endif %}
   </div>
 </article>
 
